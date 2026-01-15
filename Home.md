@@ -1,1 +1,176 @@
-Welcome to the ratworks wiki!
+# Elevator Pitch
+
+A strategy game set in 1865 about winning the race to build the first transcontinental railroad.
+
+# Objectives
+
+- Compete against AI or other players, the first to connect the two coasts wins
+- Scoreboard of speed
+- Just the difficulty of making it (Frostpunk, Risk of Rain). The first few attempts _designed_ to fail
+- Creative enjoyment.  Building a nice railroad with lots of customisation
+- Narrative enjoyment.  A compelling storyline and characters you meet along the way
+- Technical enjoyment.  Feats of skill required in the knowledge of systems and in controls
+- A game of two sides; the railroad building and the politicking
+
+# Mechanics
+
+- Competitors
+- Religion
+- Recruitment
+- Supplies and Suppliers
+- Town Building
+- Upgrades
+- Assigning Management
+- Selling land along your route
+- A player can choose their starting position along the west coast, using the information from the faded view of terrain to choose what they think is a strategic starting location.  What else can they see to help make this decision?  Cities?  Resources?
+- Is the player able to see their opponents starting location?  How do we decide which order?
+- Does the track keep auto-building or does the player place the route?
+- Does everyone play on a single world (e.g. Foxhole), or different ones?.  I think it would be difficult to implement a multiplayer game to start with so we should park this idea and go with a single player game for now.
+- Like the idea of some scales that you need to keep balanced to show how chaotic the group of people building the railroad is, and how finely they're kept together through good management.  If it's visual scales in the game what would the two sides be?  This feels a little similar to the ink in Frostpunk 2 to show how aggravated each of the factions are.  The KIngdom game did this too with decisions proactively or negatively impacting each faction, where the game ended if you didn't keep them balanced.  I don't think that was that fun as you just kept them balanced rather than making a decision on whether to favour one faction more than the other.  I also don't think there were obvious benefits to choosing one.
+- Does the player need to move Hell on Wheels (the town) forward manually?  The bigger the distance between the town and the front of the track the more time is spent commuting rather than building.  But how would this mechanic be fun?
+- Taking a snaking longer route takes longer to get to the coast but provides more money/supplies and allows connecting to towns.  However snaking too much increases the risk of congress finding out.  What happens if they do?
+- Building vs sabotaging your opponent
+- The fun of the game is deciding your route based on your game plan; political strategist, builder, honest, etc.  All these styles should be fun to play, but don't all need to be made equal.  Or do they?  Is it fun if there's one style that's clearly the best?
+- At the start of the game the only thing visible is the full length of the West Coast, with a faded view of the terrain heading eastwards, but with a fog of war covering ~70% of the map to the east.
+- Fog of War, and how to reveal
+- During your turn there are a number of activities you can perform:
+- Building
+- Sabotaging your opponents
+- Do we actually want to be turn based like this?  If so how many actions can you perform each turn?
+- Can spent more time at the start of the game to gather more info on the route to take and to gather credit
+- How does unit placement work?
+- Turn based or real time?
+- What is the smallest addition to make the placing of track fun?  What is the game loop?
+- Minigames? Is that a copout?
+- A house of cards decision tree (literally), where you need to be careful for it to not collapse.
+- Like the idea of these scales or house of cards things where its a physical representation of something not just a number or a table.
+- Is the game split into chapters where you just need to connect towns or locations along the route?  Tour De France style.  Would play nice into a narrative-driven style.  Other than to thread a story together I don't think this is very good.  Not sure a heavy narrative "play it once" is the style I want to go for.
+- Alongside the mental challenge of the game how can I add technical (physical) or creative challenge?
+- Some level of micromanagement or exploration maybe?
+- The age old "numbers going up" fun.
+- Can we avoid traditional upgrade trees to focus on more natural upgrades?
+- Need some way to visualise how long it takes for a train to traverse a length of track
+
+# Combat
+
+- Combat violent threats that come from natives, sabotage from rivals, and criminals.
+- Law and Order can be maintained through railroad security, community / religion (if connected to missions), or through the US army (if connected to forts).
+- Like workers and resources, these units (religious and military) need time to arrive depending on the distance to their source and when the next train is due to arrive (or they ride themselves).
+- When building track through hostile native territory there is a percentage risk of an attack.
+- Track that is placed through hostile territory is at risk of sabotage
+- Trains that pass through hostile territory are at risk of assault
+- Hostile territory can be converted into peaceful territory through negotiations or by finding and destroying settlements
+- To destroy a settlement you need to create a group of units (ideally including Soldiers) and direct them to the area
+- Peace Treaties can be negotiated.  Might be nice to have various minigames to barter these.  What could they be?  Something with humour about respectfulness.  Reaction games are normally quite good.  Or some skill based card/dice game.  Is there some game from history we can steal?
+- Treaties can be revoked by either side if they feel unfairly treated, reverting to a hostile state.
+- The idea of a reputation meter feels a little derivative from other games (EU4), is there something more interesting we can do?
+- Forego claims on lands
+- Money (bulk payment or monthly stipend)
+- Random events like sacrifices (...is this racist?)
+- Perhaps peacefulness could be impacted by the relative size of the railroad security vs the native strength
+- Or do we just not allow negotiations if there isn't enough to barter?
+- An alternative could be just minigames to maintain peace, but would that get annoying?  Or put too much focus on the technical skill rather than strategy?
+
+
+📝 Pretty much everywhere it would be good to do some historical research on these things to make sure they're done properly.
+
+📝 Where possible we should avoid using points for things like security and religion, it'd be nice as much as possible for these things to be obvious through visualisation of the world.
+
+🤝🏼 The game speed will be slow and strategic rather than hectic like Unrailed.  I think this plays better with the strategy elements of the game, rather than Unrailed which is going for more of a party game style.  Slow enough for players to have time to think about their decisions.
+
+# Game Loop
+
+- Dave the Diver
+- Factorio
+
+- But do we need a game loop like this?  Do all games have one?
+- Seems like slapping on a new game rather than fix the main one, but is that not true for DTD too?
+
+- In Civ there's the explosion of choices as the game goes on.  A neat trick to add complexity as player skill grows.
+- If exploration is a key component of the game loop then how do we make this fun (and just work full stop)?
+- Exploring shouldn't come at a cost (still make money, building takes time) so people are free to do it as much as they want.
+- Element of skill (mental or technical?)
+
+# The Map
+
+🤝🏼 Random map generation rather than a pre-created one based.  Although this means we have less control and less ability to tweak the map for maximum enjoyment, it gives more replayability and means the fog of war isn't pointless.
+
+- Rivers
+- Native Territory
+- Mountains
+- Elevations
+- Towns and Cities
+
+
+# Trains
+
+## Recruitment
+
+Trains arrive at Intervals to drop off new Workers.
+
+Intervals are determined by the distance to towns, or even just by visually watching the train travelling the tracks.
+
+How could the player (or we as the game makers) influence the types or quantity of workers that you get?
+
+Is it then worthwhile to go a less direct route to connect more towns on the way.
+
+## Track Capacity
+
+Only one train can be on a section of track at a given time.
+By increasing capacity you can have more trains arrive and therefore more frequent workers and suppliers.
+
+# Units
+
+Workers (Unit)
+
+Lobbyist (Unit)
+
+Surveyors (Unit) are a unit type used to remove the fog of war and to place flags for the future track placement.
+
+Soldier (Unit) cannot be trained or hired like other units.  They can be requested from Forts depending on your political situation.
+
+# Exploration (Surveying)
+
+- Needs to have speed and responsiveness.  No sending explorers out (maybe later in the game).
+- Lots of things to find; settlements, natives, animals, resources, side missions, lore, and the main one - **routes**
+- Can buy maps from locals to unlock area with various levels of accuracy
+- Can you ask people too depending on how the locals view you?  Or based on if you have special units?  Or on completing minigames like a game of cards in a pub?
+
+# Alpha
+
+- Simple, premade map with the two coasts on it
+- The ability to place track
+- Send out explorers
+- Track just takes time to build rather than any money or resources
+
+# Cutting
+
+Cutting involves removing terrain to reduce train travel time and increase range.
+
+Cutting adds initial construction time at the benefit of run time.
+
+Tunnelling is a form of cutting but through otherwise insurmountable terrain.  However it takes longer than a standard cut.  Special materials like TNT can be used to speed tunnelling up.  It requires the Tunnelling skill to be done successfully.  Tunnels can collapse during construction depending on the skill level of the tunnellers and maintenance of the tunnels.
+
+Bridging is the same as tunnelling.  It requires special materials and skills.
+
+You cannot cut on built rail.  Unless we add the ability to deactivate rail but that feels a bit complex to me.  But they could build a new parallel rail.
+
+# Placing Rail
+
+We gave a few options for placing rail.  It's a key component of the game so it's important to get it right.
+
+- Fixed segments like Rollercoaster Tycoon
+- Place markers and AI will connect them.  It would allow clicking mid-rail if we support parallel rail.
+- Draw it with the mouse MS Paint style
+- Auto places, perhaps based on some player decisions
+- Draw with the arrow keys
+
+I think my favourite is placing markers, and helpfully I think this is similar to how they were actually built.  Need to make sure this gives enough fine control for tight threading-the-needle moments.
+
+Show a ghost track to show how points would connect before confirming.
+
+Can always cancel; before a marker is reached.  Also can delete sections of track.
+
+Track has some momentum... or does it depend on zoom level?
+
+Momentum looks nicer but harder to play with.
