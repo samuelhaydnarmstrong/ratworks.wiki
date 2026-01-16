@@ -20,6 +20,7 @@ A strategy game set in 1865 about winning the race to build the first transconti
 - Supplies and Suppliers
 - Town Building
 - Upgrades
+- Seasons (Winter)
 - Assigning Management
 - Selling land along your route
 - A player can choose their starting position along the west coast, using the information from the faded view of terrain to choose what they think is a strategic starting location.  What else can they see to help make this decision?  Cities?  Resources?
@@ -82,10 +83,8 @@ A strategy game set in 1865 about winning the race to build the first transconti
 
 - Dave the Diver
 - Factorio
-
 - But do we need a game loop like this?  Do all games have one?
 - Seems like slapping on a new game rather than fix the main one, but is that not true for DTD too?
-
 - In Civ there's the explosion of choices as the game goes on.  A neat trick to add complexity as player skill grows.
 - If exploration is a key component of the game loop then how do we make this fun (and just work full stop)?
 - Exploring shouldn't come at a cost (still make money, building takes time) so people are free to do it as much as they want.
