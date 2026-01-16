@@ -4,29 +4,36 @@ A strategy game set in 1865 about winning the race to build the first transconti
 
 # Objectives
 
-- Compete against AI or other players, the first to connect the two coasts wins
-- Scoreboard of speed
-- Just the difficulty of making it (Frostpunk, Risk of Rain). The first few attempts _designed_ to fail
-- Creative enjoyment.  Building a nice railroad with lots of customisation
-- Narrative enjoyment.  A compelling storyline and characters you meet along the way
-- Technical enjoyment.  Feats of skill required in the knowledge of systems and in controls
-- A game of two sides; the railroad building and the politicking
+The main objective of the game is to compete against AI to be the first to connect the two coasts via railroad.  We could add in a scoreboard of speed (or score but we'd need to come up with a formula), but I'm not sure it's necessary.
+
+The interesting thing for me is about how hard we make this.  It could be inevitable that you make it regardless of your choices, you might just not be first.  Or we could make it more like Frostpunk or Risk of Rain where you're guaranteed to fail on the first few attempts while you learn the ropes.
+
+Do we also make it a game with multiple sides, like Dave the Diver where there's the Fishing vs the Sushi.  I quite like the idea of the railway building vs the politicking.  Would doing both be necessary, or just the ideal?
+
+# The Fun
+
+I've been thinking of the categories of enjoyment that players could get from the game and how we can build mechanics for each of them.  So far I've thought of:
+
+- Creative enjoyment.  Plenty of customisation options to create their railroad, towns, and company how they like.
+- Narrative enjoyment.  A compelling storyline, events, and characters you meet along the way.
+- Technical enjoyment.  Feats of skill required in the controls.  Things like timing minigames, e.g. Gone Fishing
+- Big Brain enjoyment.  Probably a subset of Technical, but basically knowledge of the systems of the game, e.g. Making the decision to avoid the mountains during winter.
 
 # Mechanics
 
-- Competitors
+- AI/Competitors.  Do we have just one opponent who you can choose the difficulty of?  Or different opponents with different styles?  Do you only verse one at a time, or all of them?
 - Religion
 - Recruitment
 - Supplies and Suppliers
 - Town Building
 - Upgrades
-- Seasons (Winter)
-- Assigning Management
+- Seasons.  Each one having effects in the game like mountains being perilous during winter.
+- Assigning Management.  Choosing your senior leaders (head of security, head of each crew, foreman)
+- Significant characters, e.g. the madame, the saloon owner, the priest
 - Selling land along your route
 - A player can choose their starting position along the west coast, using the information from the faded view of terrain to choose what they think is a strategic starting location.  What else can they see to help make this decision?  Cities?  Resources?
 - Is the player able to see their opponents starting location?  How do we decide which order?
 - Does the track keep auto-building or does the player place the route?
-- Does everyone play on a single world (e.g. Foxhole), or different ones?.  I think it would be difficult to implement a multiplayer game to start with so we should park this idea and go with a single player game for now.
 - Like the idea of some scales that you need to keep balanced to show how chaotic the group of people building the railroad is, and how finely they're kept together through good management.  If it's visual scales in the game what would the two sides be?  This feels a little similar to the ink in Frostpunk 2 to show how aggravated each of the factions are.  The KIngdom game did this too with decisions proactively or negatively impacting each faction, where the game ended if you didn't keep them balanced.  I don't think that was that fun as you just kept them balanced rather than making a decision on whether to favour one faction more than the other.  I also don't think there were obvious benefits to choosing one.
 - Does the player need to move Hell on Wheels (the town) forward manually?  The bigger the distance between the town and the front of the track the more time is spent commuting rather than building.  But how would this mechanic be fun?
 - Taking a snaking longer route takes longer to get to the coast but provides more money/supplies and allows connecting to towns.  However snaking too much increases the risk of congress finding out.  What happens if they do?
@@ -100,7 +107,6 @@ A strategy game set in 1865 about winning the race to build the first transconti
 - Elevations
 - Towns and Cities
 
-
 # Trains
 
 ## Recruitment
@@ -173,3 +179,9 @@ Can always cancel; before a marker is reached.  Also can delete sections of trac
 Track has some momentum... or does it depend on zoom level?
 
 Momentum looks nicer but harder to play with.
+
+# Out of Scope
+
+There's so much that could be built in this project so it's important that some things are ruled out to keep the scope reasonable, and also since it's our first game to keep things achievable within our limited skillset and time.
+
+- No multiplayer support.  This is something we could maybe add in a future version or a sequel (let's get the first game done first), but for now adding all of that hard network stuff doesn't seem worth it.  I don't think it's a fundamental part of what will make the game fun.  It would be quite fun to have a massively multiplayer version at some point for some real chaos.
