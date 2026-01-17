@@ -143,6 +143,8 @@ Dispatched units require resources for every movement (or just based on time?) s
 
 `What traits can all units have that make them difficult to work together`
 
+`How do we differentiate between units you can see and move on the map and those you can't?  e.g. the surveyor is a unit you move but the workers are not.  Are all units able to be detached from the railroad and moved?`
+
 ## Workers
 
 Workers can be assigned roles to fulfil various tasks around the railroad:
