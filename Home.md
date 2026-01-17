@@ -46,6 +46,7 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Need some way to visualise how long it takes for a train to traverse a length of track
 - Managing the delivery of supplies like food, drink, and payrole.
 - Can some tasks later be automated by handing them to AI, with their competency having an impact
+- Rumours
 
 # Turn Based vs Real Time
 
