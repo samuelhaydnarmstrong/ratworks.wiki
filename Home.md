@@ -1,6 +1,6 @@
 # Core mechanics:
 
-**- Race AI to win the race to build the first transcontinental railroad**
+- **Race AI to win the race to build the first transcontinental railroad**
 - Take advantage of the government, and get paid per mile of track and claim land either side to build your fortune on the way
 - Keep the company together, bridging differences between workers from different backgrounds, races, and cultures
 - Explore the Frontier and find the best route across the country
