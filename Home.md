@@ -14,10 +14,10 @@ Do we also make it a game with multiple sides, like Dave the Diver where there's
 
 I've been thinking of the categories of enjoyment that players could get from the game and how we can build mechanics for each of them.  So far I've thought of:
 
-- Creative enjoyment.  Plenty of customisation options to create their railroad, towns, and company how they like.
-- Narrative enjoyment.  A compelling storyline, events, and characters you meet along the way.
-- Technical enjoyment.  Feats of skill required in the controls.  Things like timing minigames, e.g. Gone Fishing
-- Big Brain enjoyment.  Probably a subset of Technical, but basically knowledge of the systems of the game, e.g. Making the decision to avoid the mountains during winter.
+- Creative - Plenty of customisation options to create their railroad, towns, and company how they like.
+- Narrative - A compelling storyline, events, and characters you meet along the way.
+- Technical - Feats of skill required in the controls.  Things like timing minigames, e.g. Gone Fishing
+- Big Brain - Probably a subset of Technical, but basically knowledge of the systems of the game, e.g. Making the decision to avoid the mountains during winter.
 
 # Mechanics
 
