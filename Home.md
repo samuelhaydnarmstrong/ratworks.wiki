@@ -1,10 +1,10 @@
-# Elevator Pitch
+# Core mechanics:
 
-A strategy game set in 1865 about winning the race to build the first transcontinental railroad.
+- Race AI to win the race to build the first transcontinental railroad
+- Take advantage of the government, and get paid per mile of track and claim land either side to build your fortune on the way
+- Explore the Frontier and find the best route across the country
 
 # Objectives
-
-The main objective of the game is to compete against AI to be the first to connect the two coasts via railroad.  We could add in a scoreboard of speed (or score but we'd need to come up with a formula), but I'm not sure it's necessary.
 
 The interesting thing for me is about how hard we make this.  It could be inevitable that you make it regardless of your choices, you might just not be first.  Or we could make it more like Frostpunk or Risk of Rain where you're guaranteed to fail on the first few attempts while you learn the ropes.
 
@@ -78,7 +78,6 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Perhaps peacefulness could be impacted by the relative size of the railroad security vs the native strength
 - Or do we just not allow negotiations if there isn't enough to barter?
 - An alternative could be just minigames to maintain peace, but would that get annoying?  Or put too much focus on the technical skill rather than strategy?
-
 
 📝 Pretty much everywhere it would be good to do some historical research on these things to make sure they're done properly.
 
@@ -180,8 +179,10 @@ Track has some momentum... or does it depend on zoom level?
 
 Momentum looks nicer but harder to play with.
 
-# Out of Scope
+# Constraints
 
 There's so much that could be built in this project so it's important that some things are ruled out to keep the scope reasonable, and also since it's our first game to keep things achievable within our limited skillset and time.
 
-- No multiplayer support.  This is something we could maybe add in a future version or a sequel (let's get the first game done first), but for now adding all of that hard network stuff doesn't seem worth it.  I don't think it's a fundamental part of what will make the game fun.  It would be quite fun to have a massively multiplayer version at some point for some real chaos.
+❌ Multiplayer support.  This is something we could maybe add in a future version or a sequel (let's get the first game done first), but for now adding all of that hard network stuff doesn't seem worth it.  I don't think it's a fundamental part of what will make the game fun.  It would be quite fun to have a massively multiplayer version at some point for some real chaos.
+
+❌ Speed scoreboard.  Although this would be easy to add in it doesn't feel in the spirit of the game.
