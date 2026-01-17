@@ -57,6 +57,8 @@ I've been thinking of the categories of enjoyment that players could get from th
 
 # Narrative
 
+Are we going with the 1800's America?  Or a total fiction?  Or somewhere in between?  The map, characters, and history of the railroad won't accurately represent America.  But we could still keep the general American themes like the frontier, congress, natives, etc.  Does this help players visualise the world?  Does it restrict us?
+
 Is the game split into chapters where you just need to connect towns or locations along the route?  Tour De France style.  Would play nice into a narrative-driven style.  Other than to thread a story together I don't think this is very good.  Not sure a heavy narrative "play it once" is the style I want to go for.
 
 Like the idea of these scales or house of cards things where its a physical representation of something not just a number or a table.
