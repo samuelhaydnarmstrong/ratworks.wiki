@@ -1,7 +1,8 @@
 # Core mechanics:
 
-- Race AI to win the race to build the first transcontinental railroad
+**- Race AI to win the race to build the first transcontinental railroad**
 - Take advantage of the government, and get paid per mile of track and claim land either side to build your fortune on the way
+- Keep the company together, bridging differences between workers from different backgrounds, races, and cultures
 - Explore the Frontier and find the best route across the country
 
 # Objectives
@@ -23,46 +24,52 @@ I've been thinking of the categories of enjoyment that players could get from th
 
 - AI/Competitors.  Do we have just one opponent who you can choose the difficulty of?  Or different opponents with different styles?  Do you only verse one at a time, or all of them?
 - Religion
-- Recruitment
 - Supplies and Suppliers
 - Town Building
 - Upgrades
-- Seasons.  Each one having effects in the game like mountains being perilous during winter.
 - Assigning Management.  Choosing your senior leaders (head of security, head of each crew, foreman)
-- Significant characters, e.g. the madame, the saloon owner, the priest
 - Selling land along your route
 - A player can choose their starting position along the west coast, using the information from the faded view of terrain to choose what they think is a strategic starting location.  What else can they see to help make this decision?  Cities?  Resources?
 - Is the player able to see their opponents starting location?  How do we decide which order?
-- Does the track keep auto-building or does the player place the route?
-- Like the idea of some scales that you need to keep balanced to show how chaotic the group of people building the railroad is, and how finely they're kept together through good management.  If it's visual scales in the game what would the two sides be?  This feels a little similar to the ink in Frostpunk 2 to show how aggravated each of the factions are.  The KIngdom game did this too with decisions proactively or negatively impacting each faction, where the game ended if you didn't keep them balanced.  I don't think that was that fun as you just kept them balanced rather than making a decision on whether to favour one faction more than the other.  I also don't think there were obvious benefits to choosing one.
 - Does the player need to move Hell on Wheels (the town) forward manually?  The bigger the distance between the town and the front of the track the more time is spent commuting rather than building.  But how would this mechanic be fun?
 - Taking a snaking longer route takes longer to get to the coast but provides more money/supplies and allows connecting to towns.  However snaking too much increases the risk of congress finding out.  What happens if they do?
-- Building vs sabotaging your opponent
 - The fun of the game is deciding your route based on your game plan; political strategist, builder, honest, etc.  All these styles should be fun to play, but don't all need to be made equal.  Or do they?  Is it fun if there's one style that's clearly the best?
 - At the start of the game the only thing visible is the full length of the West Coast, with a faded view of the terrain heading eastwards, but with a fog of war covering ~70% of the map to the east.
 - Fog of War, and how to reveal
-- During your turn there are a number of activities you can perform:
-- Building
-- Sabotaging your opponents
-- Do we actually want to be turn based like this?  If so how many actions can you perform each turn?
 - Can spent more time at the start of the game to gather more info on the route to take and to gather credit
-- How does unit placement work?
-- Turn based or real time?
 - What is the smallest addition to make the placing of track fun?  What is the game loop?
 - Minigames? Is that a copout?
-- A house of cards decision tree (literally), where you need to be careful for it to not collapse.
-- Like the idea of these scales or house of cards things where its a physical representation of something not just a number or a table.
-- Is the game split into chapters where you just need to connect towns or locations along the route?  Tour De France style.  Would play nice into a narrative-driven style.  Other than to thread a story together I don't think this is very good.  Not sure a heavy narrative "play it once" is the style I want to go for.
 - Alongside the mental challenge of the game how can I add technical (physical) or creative challenge?
 - Some level of micromanagement or exploration maybe?
 - The age old "numbers going up" fun.
 - Can we avoid traditional upgrade trees to focus on more natural upgrades?
 - Need some way to visualise how long it takes for a train to traverse a length of track
+- Managing the delivery of supplies like food, drink, and payrole.
+- Can some tasks later be automated by handing them to AI, with their competency having an impact
+
+# Turn Based vs Real Time
+
+- Turn based or real time?
+- Do we actually want to be turn based like this?  If so how many actions can you perform each turn?
+- During your turn there are a number of activities you can perform: Building, Sabotaging your opponents
+- Building vs sabotaging your opponent
+
+# Narrative
+
+Is the game split into chapters where you just need to connect towns or locations along the route?  Tour De France style.  Would play nice into a narrative-driven style.  Other than to thread a story together I don't think this is very good.  Not sure a heavy narrative "play it once" is the style I want to go for.
+
+Like the idea of these scales or house of cards things where its a physical representation of something not just a number or a table.
+
+A house of cards decision tree (literally), where you need to be careful for it to not collapse.
+
+Significant characters, e.g. the madame, the saloon owner, the priest
+
+Like the idea of some scales that you need to keep balanced to show how chaotic the group of people building the railroad is, and how finely they're kept together through good management.  If it's visual scales in the game what would the two sides be?  This feels a little similar to the ink in Frostpunk 2 to show how aggravated each of the factions are.  The KIngdom game did this too with decisions proactively or negatively impacting each faction, where the game ended if you didn't keep them balanced.  I don't think that was that fun as you just kept them balanced rather than making a decision on whether to favour one faction more than the other.  I also don't think there were obvious benefits to choosing one.
 
 # Combat
 
 - Combat violent threats that come from natives, sabotage from rivals, and criminals.
-- Law and Order can be maintained through railroad security, community / religion (if connected to missions), or through the US army (if connected to forts).
+- Law and Order can be maintained through railroad security, community / religion (if connected to missions or churches are built), or through the US army (if connected to forts).
 - Like workers and resources, these units (religious and military) need time to arrive depending on the distance to their source and when the next train is due to arrive (or they ride themselves).
 - When building track through hostile native territory there is a percentage risk of an attack.
 - Track that is placed through hostile territory is at risk of sabotage
@@ -106,6 +113,8 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Elevations
 - Towns and Cities
 
+Seasons.  Each one having effects in the game like mountains being perilous during winter.
+
 # Trains
 
 ## Recruitment
@@ -125,13 +134,33 @@ By increasing capacity you can have more trains arrive and therefore more freque
 
 # Units
 
-Workers (Unit)
+Dispatched units require resources for every movement (or just based on time?) so must be sent out with a decent supply for whatever mission they're planning on undertaking, including for the return journey!  Supplies can be picked up in various ways on the way (friendly settlements, foraging).  If a unit runs out of resources does it die or does it get stuck?  It must die after some time but perhaps there's a grace period where they can be rescued by sending out other units?  If things are looking desperate is there a way to _hunker down_?
+
+`How does unit placement work?`
+
+`What traits can all units have that make them difficult to work together`
+
+## Workers
+
+Workers can be assigned roles to fulfil various tasks around the railroad:
+
+- Cutting
+- Track laying
+- Tunnelling
+- Bridge building
+- Railroad security
+
+`What skills can workers have that enable or improve certain tasks?`
 
 Lobbyist (Unit)
 
-Surveyors (Unit) are a unit type used to remove the fog of war and to place flags for the future track placement.
+## Surveyors
 
-Soldier (Unit) cannot be trained or hired like other units.  They can be requested from Forts depending on your political situation.
+Surveyors are a unit type used to remove the fog of war and to place flags for the future track placement.
+
+## Soldiers
+
+Soldier cannot be trained or hired like other units.  They can be requested from Forts depending on your political standing.
 
 # Exploration (Surveying)
 
@@ -159,6 +188,8 @@ Bridging is the same as tunnelling.  It requires special materials and skills.
 
 You cannot cut on built rail.  Unless we add the ability to deactivate rail but that feels a bit complex to me.  But they could build a new parallel rail.
 
+Some degree of cutting needs to happen in front of the railroad.  Some part of the strategy of the game is ensuring you have a good amount of workers dedicated to each task to minimise waste, e.g. enough cutters in front of the track laying.
+
 # Placing Rail
 
 We gave a few options for placing rail.  It's a key component of the game so it's important to get it right.
@@ -175,7 +206,7 @@ Show a ghost track to show how points would connect before confirming.
 
 Can always cancel; before a marker is reached.  Also can delete sections of track.
 
-Track has some momentum... or does it depend on zoom level?
+Track has some momentum... or does it depend on zoom level?  I think we do need to decide this.
 
 Momentum looks nicer but harder to play with.
 
