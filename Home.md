@@ -224,3 +224,14 @@ There's so much that could be built in this project so it's important that some 
 ❌ Multiplayer support.  This is something we could maybe add in a future version or a sequel (let's get the first game done first), but for now adding all of that hard network stuff doesn't seem worth it.  I don't think it's a fundamental part of what will make the game fun.  It would be quite fun to have a massively multiplayer version at some point for some real chaos.
 
 ❌ Speed scoreboard.  Although this would be easy to add in it doesn't feel in the spirit of the game.
+
+# Rail Animation
+
+Currently the rail animation replays from the start whenever new points are added.  This section discusses some options to address this:
+
+1. When a new point is added rather than setting progress back to 0.0 we calculate the length of the existing track, the length of the addition, and work out what the progress should be for it to start from the previous point.  This solution purely uses the shader and from what I here online about them I assume is the most efficient way to do this.
+2. When a new point is added don't immediately add it to the Line2D.  Instead store it in memory and create a new Line2D point at the start.  Then on a time mover the Line2D point towards the specified position.  This is similar to how the Surveyor walks currently.  The idea here is that the animation is actually done through moving the Line2D rather than any shaders.  This could come with some benefits when it comes to later game elements who might want to know how the progress is (although perhaps they can get this from a variable).
+3. Split the Rail into separate Line2Ds for each section of track, each one with its own progress.  My concern with this approach is that it'll mean over time there could be hundreds or thousands of Line2Ds created.
+4. Building upon 3 we could have new Line2Ds for sections of track which are under construction, but once they're built we collapse them into the single Line2D for the built rail.  This means that we'll only ever have a handful of these Line2Ds while the rail is under construction and they'll always be tending to a single rail.
+
+For now it seems like Option 1 is the simplest, it's just a bit of line maths which hopefully there's some in-built stuff for.  If we need to review it later for some additional functionality then we can.
