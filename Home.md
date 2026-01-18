@@ -118,7 +118,7 @@ Like the idea of some scales that you need to keep balanced to show how chaotic 
 
 Seasons.  Each one having effects in the game like mountains being perilous during winter.
 
-Does the world get harder the further east you go?  Although I feel like this is a decent game mechanic for ramping up the difficulty after the player has got the basics, it feels a little formulaic.  It might be more fun to give players the tools for every problem from the start, with a map equally spread with difficulty, and let the player decide which route to go and which skills to focus on.
+Does the world get harder the further east you go?  Although I feel like this is a decent game mechanic for ramping up the difficulty after the player has got the basics, it feels a little formulaic.  It might be more fun to give players the tools for every problem from the start, with a map equally spread with difficulty, and let the player decide which route to go and which skills to focus on.  If we did do this then a fun endgame mode could be the ability to play the game the other way around, East to West, starting with high difficulty and ending in sprint.  Actually, ending in a sprint could be good for the main West to East game too...
 
 # Trains
 
