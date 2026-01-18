@@ -235,3 +235,9 @@ Currently the rail animation replays from the start whenever new points are adde
 4. Building upon 3 we could have new Line2Ds for sections of track which are under construction, but once they're built we collapse them into the single Line2D for the built rail.  This means that we'll only ever have a handful of these Line2Ds while the rail is under construction and they'll always be tending to a single rail.
 
 For now it seems like Option 1 is the simplest, it's just a bit of line maths which hopefully there's some in-built stuff for.  If we need to review it later for some additional functionality then we can.
+
+# Settlements
+
+## Building
+
+Settlements can be constructed in tiles along the train route.  Settlements generate resources depending on the tile they're in.  E.g forests generate wood, plains food.  Settlement generation depends on population.  Population increases lightly to a limit over time.  Can be boosted by sending units.  Need enough resources to create them.  At risk of attack.  Need to be self-sustaining or have food sent to them.  Also need resources to grow.
