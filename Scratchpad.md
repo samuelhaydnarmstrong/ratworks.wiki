@@ -141,6 +141,8 @@ By increasing capacity you can have more trains arrive and therefore more freque
 
 Dispatched units require resources for every movement (or just based on time?) so must be sent out with a decent supply for whatever mission they're planning on undertaking, including for the return journey!  Supplies can be picked up in various ways on the way (friendly settlements, foraging).  If a unit runs out of resources does it die or does it get stuck?  It must die after some time but perhaps there's a grace period where they can be rescued by sending out other units?  If things are looking desperate is there a way to _hunker down_?
 
+Thinking about moving away from having dedicated units like surveyors, and instead have a _worker pool_ which is treated almost like a resource.  It can be attached to settlements or it can be detached as a unit which can then move around the map.  Would be good to consider how this could play nicely with the idea of skills (e.g. surveying and lobbying).
+
 `How does unit placement work?`
 
 `What traits can all units have that make them difficult to work together`
@@ -239,3 +241,16 @@ For now it seems like Option 1 is the simplest, it's just a bit of line maths wh
 # Exploring
 
 Exploring the map is done through sending units into the fog.  Does more units make any difference?  Are there skills or equipment that they should take?
+
+# Information
+
+Playing with a few different methods of storing information about the game right now, which may eventually need to be collapsed down:
+
+- Wiki Scratchpad
+- Tickets
+- Discussions
+- This Dev Log
+
+# UI
+
+Would like to revisit the UI continuously with the idea of _"Can this information be told to the player implicitly in the game world, rather than explicitly in a UI component"_.
