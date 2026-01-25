@@ -22,6 +22,7 @@ I've been thinking of the categories of enjoyment that players could get from th
 
 # Mechanics
 
+- Maps are needed to not forget discovered land. Squares are randomly forgotten after some time otherwise. Maps are made from paper. Need to get them home to save them. Is a skill required to make them?
 - AI/Competitors.  Do we have just one opponent who you can choose the difficulty of?  Or different opponents with different styles?  Do you only verse one at a time, or all of them?
 - Religion
 - Supplies and Suppliers
