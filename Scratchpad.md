@@ -255,3 +255,27 @@ Playing with a few different methods of storing information about the game right
 # UI
 
 Would like to revisit the UI continuously with the idea of _"Can this information be told to the player implicitly in the game world, rather than explicitly in a UI component"_.
+
+# Settlements
+
+- [ ] Settlements can be started by clicking a tile along a train route and clicking the "Found Settlement" button.
+- [ ] Require resources to be started.  What could these be?  Units too?
+- [ ] Requires food to be maintained, requires timber to grow.  Need to review once we've decided what resources the game will have.
+- [ ] Some settlements already exist throughout the world, ranging from large cities (the most important of which is the Capital), to native settlements, to individual homesteads, forts, and chapels.
+
+**Resources**
+
+- [ ] Settlements generate resources depending on the tile they're in, e.g. forests generate wood, plains food.  Resources are stored in the Settlement Inventory.
+- [ ] The Settlement Inventory can be accessed by clicking on the tile.
+- [ ] Settlement resource generation depends on population.
+
+**Population**
+
+- [ ] Population increases lightly to a limit over time.  Can population be taken as units?
+- [ ] Population can be boosted by sending units.  Can you take the units back?
+
+**Combat**
+
+- [ ] At risk of attack.  An attacked settlement will no longer produce resources.  Depending on the damage it may need to be repopulated or reconstructed.
+- [ ] If weapons are stored in the settlement inventory then they will be used by the population to defend against attack
+- [ ] Creating a settlement in native territory will have a negative impact on their opinion of you.  Unless you have an appropriate treaty.
