@@ -281,3 +281,11 @@ Would like to revisit the UI continuously with the idea of _"Can this informatio
 - [ ] Creating a settlement in native territory will have a negative impact on their opinion of you.  Unless you have an appropriate treaty.
 
 # Resources
+
+- [x] **Money** is the primary resource of the game and can be used to buy others.  It can be made by selling resources, taking loans, various businesses, and grants from the government.
+- [x] **Food** is a resource used to sustain units and settlements.
+- [ ] **Wood** is a resource used to build settlements.
+- [ ] **Track** is a resource used to build track
+- [ ] **Guns** are a resource used by units and settlements in combat.
+
+Touching upon another feature, Seasons, we could possibly have it that during winter months Settlements #38 additionally need a supply of wood for maintenance.
