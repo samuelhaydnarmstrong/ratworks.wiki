@@ -279,3 +279,5 @@ Would like to revisit the UI continuously with the idea of _"Can this informatio
 - [ ] At risk of attack.  An attacked settlement will no longer produce resources.  Depending on the damage it may need to be repopulated or reconstructed.
 - [ ] If weapons are stored in the settlement inventory then they will be used by the population to defend against attack
 - [ ] Creating a settlement in native territory will have a negative impact on their opinion of you.  Unless you have an appropriate treaty.
+
+# Resources
