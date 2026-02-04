@@ -7,18 +7,18 @@
 
 # Roadmap
 
-January: Foundations
-February: Exploration
-March: Rail
-April: Settlements
-May: Combat
-June: ?
-July: ?
-August: ?
-September: ?
-October: ?
-November: ?
-December: ?
+- January: Foundations
+- February: Exploration
+- March: Rail
+- April: Settlements
+- May: Combat
+- June: ?
+- July: ?
+- August: ?
+- September: ?
+- October: ?
+- November: ?
+- December: ?
 
 # Interesting Mechanics
 
