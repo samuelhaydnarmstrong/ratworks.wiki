@@ -5,12 +5,6 @@
 - **Manage**.  Keep the company together, bridging differences between workers from different backgrounds, races, and cultures
 - **Explore**. Navigate the Frontier and find the best route across the country
 
-# Objectives
-
-The interesting thing for me is about how hard we make this.  It could be inevitable that you make it regardless of your choices, you might just not be first.  Or we could make it more like Frostpunk or Risk of Rain where you're guaranteed to fail on the first few attempts while you learn the ropes.
-
-Do we also make it a game with multiple sides, like Dave the Diver where there's the Fishing vs the Sushi.  I quite like the idea of the railway building vs the politicking.  Would doing both be necessary, or just the ideal?
-
 # The Fun
 
 I've been thinking of the categories of enjoyment that players could get from the game and how we can build mechanics for each of them.  So far I've thought of:
@@ -20,7 +14,7 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Technical - Feats of skill required in the controls.  Things like timing minigames, e.g. Gone Fishing
 - Big Brain - Probably a subset of Technical, but basically knowledge of the systems of the game, e.g. Making the decision to avoid the mountains during winter.
 
-# Mechanics
+# Unsorted (Brain dump) mechanics
 
 - Maps are needed to not forget discovered land. Squares are randomly forgotten after some time otherwise. Maps are made from paper. Need to get them home to save them. Is a skill required to make them?
 - AI/Competitors.  Do we have just one opponent who you can choose the difficulty of?  Or different opponents with different styles?  Do you only verse one at a time, or all of them?
@@ -48,6 +42,13 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Managing the delivery of supplies like food, drink, and payrole.
 - Can some tasks later be automated by handing them to AI, with their competency having an impact
 - Rumours
+- Do we also make it a game with multiple sides, like Dave the Diver where there's the Fishing vs the Sushi.  I quite like the idea of the railway building vs the politicking.  Would doing both be necessary, or just the ideal?
+
+# Difficulty
+
+How hard should the game be?
+
+It could be inevitable that you make it regardless of your choices, you might just not be first.  Or we could make it more like Frostpunk or Risk of Rain where you're guaranteed to fail on the first few attempts while you learn the ropes.
 
 # Turn Based vs Real Time
 
