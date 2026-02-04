@@ -43,6 +43,7 @@ I've been thinking of the categories of enjoyment that players could get from th
 - Can some tasks later be automated by handing them to AI, with their competency having an impact
 - Rumours
 - Do we also make it a game with multiple sides, like Dave the Diver where there's the Fishing vs the Sushi.  I quite like the idea of the railway building vs the politicking.  Would doing both be necessary, or just the ideal?
+- Want the game to be somewhat Dwarf Fortressy in the sense that it's a simple UI but with extensible mechanics where we can add things that we're interested in, regardless of what they are
 
 # Difficulty
 
