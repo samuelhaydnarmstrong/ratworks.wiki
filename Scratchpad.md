@@ -1,9 +1,15 @@
-# Core mechanics:
+# Elevator Pitch
 
 - **Race to win the race to build the first transcontinental railroad**
 - **Scheme**. Take advantage of the government, and get paid per mile of track and claim land either side to build your fortune on the way
-- **Manage**.  Keep the company together, bridging differences between workers from different backgrounds, races, and cultures
+- **Manage**.  Manage workers and resources to keep the construction moving forward
 - **Explore**. Navigate the Frontier and find the best route across the country
+
+# Interesting Mechanics
+
+- Money is a physical resource like everything else that must be moved around and protected
+- You get paid per mile and get the land either side of the track for settlement or selling
+- Units are generic but have skills and equipment for various tasks, e.g. exploring vs lobbying
 
 # The Fun
 
