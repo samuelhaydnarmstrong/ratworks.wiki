@@ -303,3 +303,16 @@ Would like to revisit the UI continuously with the idea of _"Can this informatio
 - [ ] **Guns** are a resource used by units and settlements in combat.
 
 Touching upon another feature, Seasons, we could possibly have it that during winter months Settlements #38 additionally need a supply of wood for maintenance.
+
+# Recruitment
+
+- [ ] A new button in cities for **Recruitment** which opens the recruitment popup
+- [ ] The Recruitment popup lists a number of people ready to be recruited
+- [ ] The maximum number of recruits depends on the size of the city
+- [ ] You can recruit from any city, regardless of whether it's connected by rail, but you'll need resources to dispatch them
+
+# Storyline
+
+- Start the game in the Capital where you're starting your rail company
+- Hire your first workers to begin exploring
+- Choose where to start your rail. Currently this is a totally free choice but perhaps it should just be one of a number of cities along the coast.
