@@ -5,6 +5,21 @@
 - **Manage**.  Manage workers and resources to keep the construction moving forward
 - **Explore**. Navigate the Frontier and find the best route across the country
 
+# Roadmap
+
+January: Foundations
+February: Exploration
+March: Rail
+April: Settlements
+May: Combat
+June: ?
+July: ?
+August: ?
+September: ?
+October: ?
+November: ?
+December: ?
+
 # Interesting Mechanics
 
 - Money is a physical resource like everything else that must be moved around and protected
