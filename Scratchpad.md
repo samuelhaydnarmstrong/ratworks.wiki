@@ -251,15 +251,6 @@ For now it seems like Option 1 is the simplest, it's just a bit of line maths wh
 
 Exploring the map is done through sending units into the fog.  Does more units make any difference?  Are there skills or equipment that they should take?
 
-# Information
-
-Playing with a few different methods of storing information about the game right now, which may eventually need to be collapsed down:
-
-- Wiki Scratchpad
-- Tickets
-- Discussions
-- This Dev Log
-
 # UI
 
 Would like to revisit the UI continuously with the idea of _"Can this information be told to the player implicitly in the game world, rather than explicitly in a UI component"_.
